@@ -1,0 +1,76 @@
+:root{
+    --blue:rgb(18, 39, 70);
+    --sil:rgb(146, 158, 170);
+    --wh:rgb(214, 214, 214);
+}
+body{
+    background-color: var(--blue);
+}
+h1,h2,h3,h4,.h1,.h2,.h3,.h4{
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: var(--wh);
+    
+}
+p,a,li{
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* NAVBAR */
+.navbar{
+    height: 75px;
+    background-color: var(--blue);
+    border-bottom: 2px solid var(--sil);
+}
+.navbar a{
+    color: var(--wh);
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+.navbar a:hover{
+    color: var(--wh);
+    transform: scale(1.1);
+    text-shadow: 2px 2px 4px var(--sil);
+}
+
+.logo{
+    height: 70px;
+}
+/* Header */
+header{
+    height: 100vh;
+    background-image:linear-gradient(rgba(18,39,70,0.5),rgba(18,39,70,0.5)) ,url(/public/media/universo.jpg);
+    background-position: center;
+    background-size: contain;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    border-bottom: 2px solid var(--sil);
+}
+h1{
+    text-shadow: 2px 2px 4px var(--wh);
+    font-size:200px ;
+    font-weight: normal;
+}
+.box{
+    border: 2px solid var(--sil);
+    color: var(--wh);
+    padding: 5px;
+    line-height: 35px;
+}
+
+/* FORM */
+label{
+    color: var(--wh);
+}
+.box-form{
+    border: 2px solid var(--sil);
+    border-radius: 20px;
+    padding: 20px;
+    background-color: rgb(19, 51, 100);
+}
